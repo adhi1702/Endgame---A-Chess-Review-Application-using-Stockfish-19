@@ -1,9 +1,22 @@
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+
+# Local environments
 **/.venv/
-**/__pycache__/
-**/*.py[cod]
+
+# Node.js
 **/node_modules/
 **/dist/
+frontend/.next/
+frontend/public/engine/
 **/*.tsbuildinfo
-backend/*.db
-backend/.pytest_cache/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# IDE
+.vscode/
