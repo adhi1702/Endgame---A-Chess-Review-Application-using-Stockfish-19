@@ -7,8 +7,7 @@ describe("opening recognition", () => {
 
     expect(game.opening).toEqual({
       ecoCode: "C50",
-      name: "Italian Game",
-      side: "White",
+      name: "Italian Game: Giuoco Piano",
     });
   });
 
@@ -19,8 +18,16 @@ describe("opening recognition", () => {
 
     expect(game.opening).toEqual({
       ecoCode: "B90",
-      name: "Sicilian Najdorf",
-      side: "Black",
+      name: "Sicilian Defense: Najdorf Variation",
+    });
+  });
+
+  it("recognizes less common White openings from the full TSV dataset", () => {
+    const game = parsePgn("1. b3 e5 2. Bb2 Nc6 3. e3 d5 *");
+
+    expect(game.opening).toEqual({
+      ecoCode: "A01",
+      name: "Nimzo-Larsen Attack: Modern Variation",
     });
   });
 });

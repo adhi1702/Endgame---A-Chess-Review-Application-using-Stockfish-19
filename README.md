@@ -21,7 +21,7 @@ Open http://localhost:3000. The dev and production build scripts copy the single
 
 - PGNs and analysis are stored in the browser's `sessionStorage` for the current tab. Closing the tab ends that session.
 - Stockfish runs locally in the browser; no Python backend, database, account, or external analysis service is used.
-- Opening recognition uses a small curated set of common lines and PGN headers when available.
+- Opening recognition uses the [Lichess chess-openings TSV dataset](https://github.com/lichess-org/chess-openings), converted to a compact local UCI index. The dataset is released under CC0 and identifies the most specific opening line shared by both players' moves.
 - Move classifications, accuracy, and the “Brilliant” label are heuristics based on engine evaluations, not official ratings.
 - Engine depth is currently fixed in the client. Analysis speed depends on the device running the browser.
 

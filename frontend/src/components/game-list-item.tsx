@@ -21,7 +21,7 @@ export function GameListItem({
           {game.opening ? (
             <>
               <b>{game.opening.name}</b>
-              <small>{game.opening.side} · {game.opening.ecoCode}</small>
+              <small>ECO · {game.opening.ecoCode}</small>
             </>
           ) : (
             <>

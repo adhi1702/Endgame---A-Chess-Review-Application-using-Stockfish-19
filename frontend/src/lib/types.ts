@@ -18,7 +18,6 @@ export type MoveClassification = (typeof moveClassifications)[number];
 export type Opening = {
   ecoCode: string;
   name: string;
-  side: "White" | "Black" | "Both";
 };
 
 export type MoveAnalysis = {

@@ -47,8 +47,8 @@ function markedPieces(
       <>
         {originalPiece.props.children}
         <g className={`piece-quality-mark ${move.analysis?.classification.toLowerCase()}`}>
-          <circle cx="36" cy="8" r="8" />
-          <text x="36" y="11" textAnchor="middle">{marker}</text>
+          <circle cx="35" cy="10" r="7" />
+          <text x="35" y="12" textAnchor="middle">{marker}</text>
         </g>
       </>
     ));

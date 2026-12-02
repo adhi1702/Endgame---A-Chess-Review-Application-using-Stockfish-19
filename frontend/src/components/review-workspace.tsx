@@ -152,9 +152,7 @@ export function ReviewWorkspace() {
     setExploration(null);
   }
 
-  const openingLabel = game.opening
-    ? `${game.opening.side === "Black" ? "Black defense" : game.opening.side === "White" ? "White opening" : "Both sides"} · ${game.opening.name}`
-    : "Opening not identified";
+  const openingLabel = game.opening ? `Opening · ${game.opening.name}` : "Opening not identified";
 
   return (
     <section className="page review-page">

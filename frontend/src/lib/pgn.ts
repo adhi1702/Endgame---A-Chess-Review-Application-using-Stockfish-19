@@ -51,7 +51,6 @@ export function parsePgn(pgn: string): ReviewGame {
       ? {
           name: openingHeader || `ECO ${ecoHeader}`,
           ecoCode: ecoHeader || "—",
-          side: "Both",
         }
       : null
   );
